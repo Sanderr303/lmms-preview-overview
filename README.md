@@ -208,10 +208,9 @@ Dummy-backend tests recorded eight mono tracks for 30 seconds, sixteen mono trac
 **Engineering note:** The file write runs on a worker, but preparing and submitting a recovery job occurs as an audio-recording handle is finalized and can involve allocation and locking. This path still needs real-time review and testing under load; the background write alone does not establish real-time safety.
 
 ## 7. Audio clip editing, fades and crossfades
+![Updated audio waveform editor showing two selections and grouped controls](https://github.com/user-attachments/assets/c3b8754c-ae25-4352-a1f6-70905ad95537)
 
-![Audio waveform editor with editing controls outlined](current-screenshots/04-audio-editor-marked.png)
-
-*The current waveform editor, shown with example audio and a selection. Red outlines identify the loop suggestion, SlicerT and AudioFileProcessor, selection, reverse, gain, normalize, undo/redo, clipboard and time-stretch controls.*
+*The updated waveform editor, showing two selected audio sections and grouped controls for playback, loops, editing and processing.*
 
 **Why:** After recording, I wanted to inspect and edit the audio without leaving LMMS.
 
